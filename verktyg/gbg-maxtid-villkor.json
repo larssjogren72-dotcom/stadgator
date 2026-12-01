@@ -12,11 +12,11 @@
   "Tillåtelsen gäller vardag klockan 08.00 - 22.00.",
   "Tillåtelsen gäller vardag klockan 06.00 - 19.00 och sön- och helgdag klockan 06.00 - 19.00."
  ],
- "last": "2026-11-01",
+ "last": "2026-12-01",
  "poster": [
   {
    "mening": "Parkering är dock tillåten under högst 1 tim i följd.",
-   "strackor": 1,
+   "strackor": 2,
    "regler": [
     {
      "dag": "alla",
@@ -421,7 +421,7 @@
   },
   {
    "mening": "Tidsbegränsningen gäller vardag utom dag före sön- och helgdag klockan 00.00 - 24.00.",
-   "strackor": 1547,
+   "strackor": 1536,
    "regler": [
     {
      "dag": "vardag-ej-dagfore",

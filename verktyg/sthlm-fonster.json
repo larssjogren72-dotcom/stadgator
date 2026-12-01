@@ -1,11 +1,11 @@
 {
  "beskrivning": "Stockholms föreskrifter lästa i RDT och jämförda med kartdatans tidsrader. Se las-sthlm-fonster.js.",
- "last": "2026-11-01",
+ "last": "2026-12-01",
  "sammanfattning": {
-  "forbud oklar": 61,
-  "forbud lika": 151,
-  "forbud dolda": 384,
+  "forbud dolda": 383,
   "forbud olasbar": 12,
+  "forbud oklar": 61,
+  "forbud lika": 152,
   "forbud avvikelse": 1,
   "andamal oklar": 95,
   "andamal dolda": 181,
@@ -136,8 +136,8 @@
   {
    "citation": "0180 2010-00968",
    "lager": "forbud",
-   "gata": "Liljeholmsbron",
-   "stadsdel": "Liljeholmen",
+   "gata": "",
+   "stadsdel": "Södermalm",
    "gallerFran": "2010-02-21",
    "stracker": 16,
    "klass": "dolda",
@@ -4246,29 +4246,6 @@
    ],
    "orsak": "datan saknar dagfore|1100|1700",
    "mening": "På markerad sträcka på Tantogatans sydöstra sida mellan Sockerbruksgränd ochJägargatan enligt kartbild får fordon inte parkeras. Förbudet gäller vardag utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00."
-  },
-  {
-   "citation": "0180 2017-03030",
-   "lager": "forbud",
-   "gata": "Tavastgatan",
-   "stadsdel": "Södermalm",
-   "gallerFran": "2017-10-04",
-   "stracker": 1,
-   "klass": "dolda",
-   "regler": [
-    [
-     "vardag-ej-dagfore",
-     700,
-     1900
-    ],
-    [
-     "dagfore",
-     1100,
-     1700
-    ]
-   ],
-   "orsak": "datan saknar dagfore|1100|1700",
-   "mening": "På markerad sträcka på Tavastgatans norra sida mellan Maria Tappgränd ochBellmansgatan enligt kartbild får fordon inte parkeras. Förbudet gäller vardag utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00."
   },
   {
    "citation": "0180 2017-03032",
@@ -16987,7 +16964,7 @@
   {
    "citation": "0180 2017-11084",
    "lager": "forbud",
-   "gata": "Stora Mossens Backe",
+   "gata": "Stora Mossens backe",
    "stadsdel": "Stora Mossen",
    "gallerFran": "2018-02-02",
    "stracker": 4,
@@ -17595,7 +17572,7 @@
    "citation": "0180 2018-00160",
    "lager": "forbud",
    "gata": "Gårdsfogdevägen",
-   "stadsdel": "Mariehäll",
+   "stadsdel": "Ulvsunda Industriområde",
    "gallerFran": "2018-02-28",
    "stracker": 10,
    "klass": "lika",
@@ -17605,7 +17582,7 @@
    "citation": "0180 2018-00161",
    "lager": "forbud",
    "gata": "Gårdsfogdevägen",
-   "stadsdel": "Ulvsunda Industriområde",
+   "stadsdel": "Mariehäll",
    "gallerFran": "2018-02-28",
    "stracker": 10,
    "klass": "lika",
@@ -27427,7 +27404,7 @@
   {
    "citation": "0180 2024-04197",
    "lager": "forbud",
-   "gata": "Klara Norra Kyrkogata",
+   "gata": "Klara norra kyrkogata",
    "stadsdel": "Norrmalm",
    "gallerFran": "2024-10-09",
    "stracker": 2,
@@ -34766,6 +34743,16 @@
    ],
    "orsak": "datan saknar torsdag|0|600",
    "mening": "På Gotlandsgatans norra sida mellan Östgötagatan och Götgatan på den sträcka somanges på kartan får fordon inte parkeras. Förbudet gäller vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och torsdag klockan 00.00 - 06.00"
+  },
+  {
+   "citation": "0180 2026-04916",
+   "lager": "forbud",
+   "gata": "Drivhusvägen",
+   "stadsdel": "Enskede Gård",
+   "gallerFran": "2026-11-30",
+   "stracker": 1,
+   "klass": "lika",
+   "mening": "På Drivhusvägens sydöstra sida mellan Palmfeltsvägen och Planterarvägen på de 5meter som anges på kartan får fordon inte parkeras. Förbudet gäller vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00"
   }
  ]
 }

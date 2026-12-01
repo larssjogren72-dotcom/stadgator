@@ -4,7 +4,7 @@
   "VF_PLATS_TYP": "Tidsreglerat parkerings-/stoppförbud",
   "DAY_TYPE": "måste vara satt"
  },
- "last": "2026-11-01",
+ "last": "2026-12-01",
  "antal": 609,
  "kartstrackor": 928,
  "ejLasbara": 11,
@@ -83,8 +83,8 @@
   },
   {
    "cit": "0180 2010-00968",
-   "gata": "Liljeholmsbron",
-   "omr": "Liljeholmen",
+   "gata": "",
+   "omr": "Södermalm",
    "n": 16
   },
   {
@@ -1004,12 +1004,6 @@
    "gata": "Tantogatan",
    "omr": "Södermalm",
    "n": 2
-  },
-  {
-   "cit": "0180 2017-03030",
-   "gata": "Tavastgatan",
-   "omr": "Södermalm",
-   "n": 1
   },
   {
    "cit": "0180 2017-03032",
@@ -1967,7 +1961,7 @@
   },
   {
    "cit": "0180 2017-11084",
-   "gata": "Stora Mossens Backe",
+   "gata": "Stora Mossens backe",
    "omr": "Stora Mossen",
    "n": 4
   },
@@ -2064,13 +2058,13 @@
   {
    "cit": "0180 2018-00160",
    "gata": "Gårdsfogdevägen",
-   "omr": "Mariehäll",
+   "omr": "Ulvsunda Industriområde",
    "n": 10
   },
   {
    "cit": "0180 2018-00161",
    "gata": "Gårdsfogdevägen",
-   "omr": "Ulvsunda Industriområde",
+   "omr": "Mariehäll",
    "n": 10
   },
   {
@@ -3005,7 +2999,7 @@
   },
   {
    "cit": "0180 2024-04197",
-   "gata": "Klara Norra Kyrkogata",
+   "gata": "Klara norra kyrkogata",
    "omr": "Norrmalm",
    "n": 2
   },
@@ -3661,6 +3655,12 @@
    "cit": "0180 2026-04490",
    "gata": "Gotlandsgatan",
    "omr": "Södermalm",
+   "n": 1
+  },
+  {
+   "cit": "0180 2026-04916",
+   "gata": "Drivhusvägen",
+   "omr": "Enskede Gård",
    "n": 1
   }
  ]

@@ -2,7 +2,7 @@
  "beskrivning": "Föreskrifter där parkering är förbjuden ÄVEN utanför det tidsfönster som står i kartdatan. Läst ur föreskriftstexten i RDT (Transportstyrelsen); meningen står i klartext per post. gallerFran = postens VALID_FROM när den lästes – stämmer den inte med kartdatan har regeln ändrats och raden ska ignoreras.",
  "kalla": "rdt.transportstyrelsen.se – föreskriftstexten i original",
  "stad": "stockholm",
- "last": "2026-11-01",
+ "last": "2026-12-01",
  "genomsokt": {
   "arendenummer": 609,
   "kartstrackor": 110,
