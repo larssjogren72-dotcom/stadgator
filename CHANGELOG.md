@@ -14,6 +14,16 @@ Varje patch-version är en logisk bunt commits (samma princip som v1.0.0–v1.5.
 redan använde), inte en version per enskild commit – annars blir en rollback
 följd av dess egen återställning två meningslösa versionsnummer i rad.
 
+## v1.59.1 – 2026-12-09
+**Förbudskortet säger «Städas nu» under föreskriftens säsongsstädning.**
+
+- Silversmedsplans södra sträcka blev röd i städtiden med v1.59.0, men kortet sa bara
+  «Parkering förbjuden». Nu står gatunamnet, «Städas nu, klart 16», städfönstret ur
+  föreskriften (onsdag 08–16, 1 nov–15 maj) och när nästa städning är. Samma för
+  Vultejusvägen och Sjöskumsvägen.
+- Bara kortets text. Vilka sträckor som är röda avgörs som förut, och andra förbud (t.ex.
+  söndagens stannaförbud på samma sträcka) visar oförändrat «Parkering förbjuden».
+
 ## v1.59.0 – 2026-12-09
 **Vinterstädning som bara stod i föreskriften, inte i kartdatan.**
 
