@@ -3809,6 +3809,19 @@ function bindForbud(pl) {
     // att betala sig till en plats (testrunda 2026-09-19).
     // stadRad = '': rubriken «Parkering förbjuden» är inget gatunamn, och uppslaget sa
     // därför «Ingen registrerad servicedag» om en gata som inte finns. Raden döljs.
+    //
+    // Föreskriftens säsongsstädning pågår (pl._stad, se aktivSasongsstad): säg det, med samma
+    // ord som städade gator i övrigt («Städas nu, klart 16») och när nästa tillfälle är.
+    // Lars 2026-12-09: Silversmedsplan var röd mitt i städningen men kortet sa bara «förbud».
+    // stadRad hålls tom av samma skäl som ovan – stadens servicedagar känner inte till fönstret.
+    if (pl._stad) {
+      const r = pl._stad.regel, now = new Date();
+      const n = nastaEgetStadFonster({ r: [r] }, now);
+      showPlaceCardV2(pl._stad.gata || 'Parkering förbjuden', `Städas nu, klart ${fmtClock(r[2])}`, '#ef4444', mid || null,
+        `Föreskriften förbjuder parkering under städningen ${sasongsregelText(r)}. Kontrollera alltid skylten på plats.`,
+        true, false, n ? nastaStadTxt(n, now).replace(/^Nästa städning/, 'Nästa gång') : null, null, null, '');
+      return;
+    }
     showPlaceCardV2('Parkering förbjuden', 'Förbud – parkera ej', '#ef4444', mid || null,
       'Stockholms stads data visar parkeringsförbud på den här sträckan. Kontrollera alltid skylten på plats.',
       true, false, null, null, null, '');
@@ -6819,6 +6832,19 @@ function sthlmSasongsstad(citation, validFrom) {
 // 1 nov–15 maj» bland lördags- och söndagsfönstren). Förbudet självt avgörs redan av
 // forbudActiveAt; det här är bara för kortet och Natt-läget när förbudet vilar och sträckan
 // visas grön. Bara när exakt en säsongsregel finns.
+// Vilken av förbudets säsongsregler gäller vid d? { regel, gata } eller null. Används bara för
+// kortets text på en röd förbudslinje – aldrig för färgen (den avgör forbudActiveAt).
+function aktivSasongsstad(fp, d) {
+  const t = sthlmFonster(fp.CITATION, fp.VALID_FROM, 'f');
+  if (!t) return null;
+  const regel = t.r.find(r => Array.isArray(r[4]) && gbgLastplatsAktiv({ r: [r] }, d) === true);
+  return regel ? { regel, gata: fp.STREET_NAME || '' } : null;
+}
+// «onsdag 08–16 (1 nov–15 maj)» ur en säsongsregel.
+function sasongsregelText(r) {
+  const dat = x => (x % 100) + ' ' + SV_MAN_KORT[Math.floor(x / 100) - 1];
+  return `${r[0]} ${fmtClock(r[1])}–${fmtClock(r[2])}` + (Array.isArray(r[4]) ? ` (${dat(r[4][0])}–${dat(r[4][1])})` : '');
+}
 function sthlmForbudSasong(citation, validFrom) {
   const t = sthlmFonster(citation, validFrom, 'f');
   if (!t) return null;
@@ -7434,15 +7460,19 @@ async function loadParkingV2(lat, lng, radius = DEFAULT_SEARCH_RADIUS_M) {
     // tidsfönstret bara stannandeförbudet, och parkering är förbjuden ändå (se
     // parkeringForbjudenOvrigTid). Rött ska stå kvar dygnet runt.
     if (forbudActiveAt(fp, tD) === false && parkeringForbjudenOvrigTid(fp.CITATION, fp.VALID_FROM) !== true) return;
+    // Är det föreskriftens SÄSONGSSTÄDNING som gör sträckan röd just nu? Då ska kortet säga
+    // «Städas nu», inte bara «Parkering förbjuden» (Silversmedsplan, Lars 2026-12-09). Färgen
+    // påverkas inte – bara vad kortet berättar.
+    const stad = aktivSasongsstad(fp, tD);
     for (let i = 0; i < line.length - 1; i++) {
       const a = line[i], b = line[i+1];
       const mid = [(a[0]+b[0])/2, (a[1]+b[1])/2];
       if (!hasAllowedNear(mid)) {
-        forbiddenLines.push({ a, b, coincident: bodyCoverage(a, b) >= COINCIDENT_COVERAGE_TH });
+        forbiddenLines.push({ a, b, coincident: bodyCoverage(a, b) >= COINCIDENT_COVERAGE_TH, stad });
         continue;
       }
       if (bodyCoverage(a, b) < REVEAL_COVERAGE_TH) {
-        forbiddenLines.push({ a, b, coincident: false });   // felaktigt svald → avslöja igen
+        forbiddenLines.push({ a, b, coincident: false, stad });   // felaktigt svald → avslöja igen
       }
     }
   }));
@@ -7792,6 +7822,7 @@ async function showSafeStreetsV2Flow(lat, lng, parkPromise = null) {
     if (vehicleMode !== 'cykel') forbiddenLines.forEach(line => {
       const pl = L.polyline([line.a, line.b].map(c => toLatLng(c[0], c[1])), { color:'#ef4444', weight:6, opacity:.9 }).addTo(grp);
       pl._coincident = line.coincident;
+      pl._stad = line.stad || null;     // föreskriftens säsongsstädning gäller nu → kortet säger «Städas nu»
       bindForbud(pl);
     });
 
@@ -9039,6 +9070,7 @@ async function showNowParkingV2Flow(lat, lng, parkPromise = null) {
     if (vehicleMode !== 'cykel') forbiddenLines.forEach(line => {
       const pl = L.polyline([line.a, line.b].map(c => toLatLng(c[0], c[1])), { color:'#ef4444', weight:6, opacity:.9 }).addTo(grp);
       pl._coincident = line.coincident;
+      pl._stad = line.stad || null;     // föreskriftens säsongsstädning gäller nu → kortet säger «Städas nu»
       bindForbud(pl);
     });
 
