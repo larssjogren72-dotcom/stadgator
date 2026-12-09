@@ -14,6 +14,25 @@ Varje patch-version är en logisk bunt commits (samma princip som v1.0.0–v1.5.
 redan använde), inte en version per enskild commit – annars blir en rollback
 följd av dess egen återställning två meningslösa versionsnummer i rad.
 
+## v1.59.0 – 2026-12-09
+**Vinterstädning som bara stod i föreskriften, inte i kartdatan.**
+
+- Silversmedsplan visades grön mitt i onsdagens städning. Föreskriften (0180 2019:02890) säger
+  förbud lördag 11–18, söndag 11–18 och «onsdag 08–16, 1 november–15 maj» – kartdatan har bara
+  lördagen. Roboten hade läst texten men kallat den «oklar» så fort en månad stod i den.
+- Nu tolkas exakt meningen «Under tiden <dag> klockan … <datum> – <datum> får (dock) fordon
+  inte parkeras». 87 föreskrifter i Stockholm, nästan alla lastplatser i ytterstaden. Riktiga
+  säsongsförbud (t.ex. Carl Barks väg, Tröskverksvägen) förblir oklara som förut.
+- Uppmätt i appen mitt i städtiden för alla 87: 81 visade redan «Städas nu» via stadens
+  servicedagar och är oförändrade, kortet också. Sex rättade: Silversmedsplan, Majrovägen,
+  Varuvägen, Saltvägen, Arvid Mörnes väg och Hägerstensvägen – på de fyra sista säger
+  föreskriften och servicedagarna olika dagar, och båda gäller.
+- För lastplatser kompletterar föreskriftens städning stadens servicedagar (det som kommer först
+  visas) – den ersätter dem inte. Natt-läget säger «flytta innan 08» kvällen före.
+- Oförändrat, uppmätt: innerstan (fem punkter) och förbudslinjerna vid fyra tidpunkter, utom
+  Silversmedsplan på onsdagen.
+- Testgrinden för tabellerna prövar det nya säsongsfältet.
+
 ## v1.58.0 – 2026-12-09
 **Fri parkering som saknades på kartan i Stockholm – utlöst av den första felrapporten.**
 
