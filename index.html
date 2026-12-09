@@ -7084,7 +7084,16 @@ function projectOnAngle(ring, angle) {
 // vid aspect≥5 byter 395 ytor till MBR-linjen, 281 mätbart bättre / 8 sämre (2,0%). Under
 // tröskeln är långsidan ett myntkast (en nästan kvadratisk yta har två nästan likvärdiga
 // kandidater 90° isär) – där lämnas diagonalen orörd, precis som innan denna ändring.
-const MBR_ASPECT_THRESHOLD = 5;
+//
+// SÄNKT 5 → 2 (2026-12-09, Lars: Silversmedsplans lilla rad 0180 2019:03024, 13,9 × 3,7 m =
+// 3,5×, ritades som diagonal – 16° snett och ut i gräset). Ny mätning, 957 ytor mot stadens
+// bilvägnät (od_gis:vagnat): median vinkelfel diagonal → långsida 2–3×: 23° → 2,5°,
+// 3–4×: 16° → 2°, 4–5×: 12° → 1,3°. De som mättes «sämre» (71 av 364) var i ett visuellt
+// stickprov på 12 nästan alltid rutor på parkeringsytor/snedrutor där närmaste väg är fel
+// facit – långsidan följde ändå den registrerade rutan, diagonalen skar tvärs över den.
+// Under 2× (nästan kvadratiskt) är långsidan fortfarande ett myntkast (1,0–1,5×: 74/71) –
+// där ligger diagonalen kvar. Se test/mockup/ytor-urval.html.
+const MBR_ASPECT_THRESHOLD = 2;
 function bayLines(f) {
   return polygonRings(f.geometry).map(r => {
     let bäst = 0, a = null, b = null;
