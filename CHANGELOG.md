@@ -14,6 +14,17 @@ Varje patch-version är en logisk bunt commits (samma princip som v1.0.0–v1.5.
 redan använde), inte en version per enskild commit – annars blir en rollback
 följd av dess egen återställning två meningslösa versionsnummer i rad.
 
+## v1.59.2 – 2026-12-09
+**Parkeringsrutor ritas längs sin långsida – inte snett från hörn till hörn.**
+
+- Silversmedsplans lilla rad (13,9 × 3,7 m) pekade snett ut i gräset. Rutor som är
+  registrerade som ytor ritas som en linje, och den följde långsidan bara när rutan var minst
+  fem gånger så lång som bred – annars drogs en diagonal mellan två hörn.
+- Nu räcker två gånger. Mätt på alla 957 sådana rutor mot stadens vägnät: medianfelet i
+  riktning går från 12–23° till 1–2,5°. Ungefär 370 rutor ändras, de flesta boendeplatser.
+- Nästan kvadratiska rutor (under 2×) ritas som förut – där finns ingen tydlig långsida.
+- Bara ritningen: vad som är tillåtet och när ändras inte.
+
 ## v1.59.1 – 2026-12-09
 **Förbudskortet säger «Städas nu» under föreskriftens säsongsstädning.**
 
