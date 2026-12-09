@@ -41,9 +41,14 @@ if (require.main === module) {
   // Kompakt, utan gatunamn: 1 600+ poster i index.html, och varje byte laddas av varje besökare.
   // Gata och mening står i sthlm-fonster.json – slå upp ärendenumret där vid granskning.
   // Fem poster per rad håller blocket läsbart i en diff utan att bli 1 600 rader långt.
+  // Lastplatsens SÄSONGSSTÄDNING (dock-regel med femte fältet, se las-sthlm-fonster.js) följer
+  // med som fjärde element. Bara den: övriga dock-regler är städnätter som stadens städdata
+  // redan visar, medan säsongsstädningen saknas i kartdatan i 87 av 87 lästa (2026-12-09).
   const poster = valda.map(p => {
     const r = p.klass === 'dolda' ? JSON.stringify(p.regler).replace(/"/g, "'") : '0';
-    return `'${p.citation.slice(5)}':['${p.gallerFran}','${p.lager === 'forbud' ? 'f' : 'a'}',${r}]`;
+    const sasong = p.lager === 'andamal' ? (p.dock || []).filter(d => Array.isArray(d[4])) : [];
+    const d = sasong.length ? ',' + JSON.stringify(sasong).replace(/"/g, "'") : '';
+    return `'${p.citation.slice(5)}':['${p.gallerFran}','${p.lager === 'forbud' ? 'f' : 'a'}',${r}${d}]`;
   });
   const rader = [];
   for (let k = 0; k < poster.length; k += 5) rader.push('    ' + poster.slice(k, k + 5).join(',') + ',');
@@ -57,7 +62,8 @@ if (require.main === module) {
     `  // Läst ur föreskriftstexten i RDT ${data.last}. ${sum(p => p.lager === 'forbud')} förbud och`
     + ` ${sum(p => p.lager === 'andamal' && p.klass === 'dolda')} lastplatser har fönster som kartdatan saknar;`,
     `  // ${sum(p => p.lager === 'andamal' && p.klass === 'lika')} lastplatser är lästa och stämmer (0).`,
-    "  // Form: 'år-löpnr': [VALID_FROM när texten lästes, 'f'örbud/'a'ndamål, regler eller 0].",
+    "  // Form: 'år-löpnr': [VALID_FROM när texten lästes, 'f'örbud/'a'ndamål, regler eller 0,",
+    "  //                    ev. lastplatsens säsongsstädning]. Regel: [dag, från, till, null, [MMDD, MMDD]?].",
     '  const STHLM_FONSTER = {',
     ...rader,
     '  };',

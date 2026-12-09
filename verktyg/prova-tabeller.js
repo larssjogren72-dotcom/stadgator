@@ -55,6 +55,9 @@ const svVeckodagar = ((html.match(/const SV_WEEKDAYS = \[([^\]]*)\]/) || [])[1] 
   .split(',').map(s => s.trim().replace(/^'|'$/g, '')).filter(Boolean);
 kolla(svVeckodagar.length === 7, 'hittar inte SV_WEEKDAYS (sju veckodagar) i index.html');
 kolla(fonsterKropp.includes('SV_WEEKDAYS[d.getDay()] === dag'), 'gbgLastplatsFonster slår inte längre upp veckodagar i SV_WEEKDAYS');
+// Säsongsstädningen (femte fältet) – läser funktionen inte säsongen gäller städningen året runt.
+kolla(/\[dag, fran, till, vecka, sasong\]/.test(fonsterKropp) && fonsterKropp.includes('Array.isArray(sasong)'),
+      'gbgLastplatsFonster läser inte längre säsongen (femte fältet)');
 const STHLM_DAGAR = VILLKOR_DAGAR.concat(svVeckodagar);
 
 function las(fil) {
@@ -134,15 +137,29 @@ if (sthlm) {
     if (p.klass === 'dolda' || p.klass === 'lika') {
       kolla(/^\d{4}-\d{2}-\d{2}$/.test(String(p.gallerFran || '')), var_ + ': gallerFran är inte ett datum');
     }
+    // En regel är [dag, från, till] eller – säsongsstädning, 2026-12-09 – [dag, från, till, null,
+    // [MMDD, MMDD]]. Ett trasigt datum gör att fönstret aldrig träffar (eller alltid), och det
+    // syns inte i appen – därför prövas månad och dag hårt.
+    const provaRegel = (r, var_) => {
+      kolla(Array.isArray(r) && (r.length === 3 || (r.length === 5 && r[3] === null && Array.isArray(r[4]))),
+            var_ + ': trasig regel ' + JSON.stringify(r));
+      if (!Array.isArray(r)) return;
+      kolla(STHLM_DAGAR.includes(r[0]), var_ + ': okänd dagtyp "' + r[0] + '"');
+      [r[1], r[2]].forEach(t => kolla(Number.isInteger(t) && t >= 0 && t <= 2400 && (t % 100) < 60,
+                                      var_ + ': ogiltigt klockslag ' + t));
+      if (r.length === 5) {
+        const s = r[4];
+        kolla(s.length === 2 && s.every(x => Number.isInteger(x) && Math.floor(x / 100) >= 1 && Math.floor(x / 100) <= 12
+                                           && x % 100 >= 1 && x % 100 <= 31),
+              var_ + ': trasig säsong ' + JSON.stringify(s));
+      }
+    };
     if (p.klass === 'dolda') {
       kolla(Array.isArray(p.regler) && p.regler.length > 0, var_ + ': dolda utan regler');
-      (p.regler || []).forEach(r => {
-        kolla(Array.isArray(r) && r.length === 3, var_ + ': trasig regel ' + JSON.stringify(r));
-        kolla(STHLM_DAGAR.includes(r[0]), var_ + ': okänd dagtyp "' + r[0] + '"');
-        [r[1], r[2]].forEach(t => kolla(Number.isInteger(t) && t >= 0 && t <= 2400 && (t % 100) < 60,
-                                        var_ + ': ogiltigt klockslag ' + t));
-      });
+      (p.regler || []).forEach(r => provaRegel(r, var_));
     }
+    // Lastplatsens dock-regler: säsongsstädningen förs in i appen (bygg-sthlm-fonster.js).
+    (p.dock || []).forEach(r => provaRegel(r, var_ + ' dock'));
   });
   // Samma urval som generatorn gör – hämtat ur generatorn, inte avskrivet.
   sthlmUrval = require('./bygg-sthlm-fonster.js').urval(sthlm);

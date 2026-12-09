@@ -2,15 +2,15 @@
  "beskrivning": "Stockholms föreskrifter lästa i RDT och jämförda med kartdatans tidsrader. Se las-sthlm-fonster.js.",
  "last": "2026-12-01",
  "sammanfattning": {
-  "forbud dolda": 383,
-  "forbud olasbar": 12,
-  "forbud oklar": 61,
   "forbud lika": 152,
-  "forbud avvikelse": 1,
-  "andamal oklar": 95,
-  "andamal dolda": 181,
-  "andamal lika": 1097,
-  "andamal olasbar": 15
+  "forbud dolda": 386,
+  "forbud oklar": 58,
+  "andamal lika": 1173,
+  "forbud olasbar": 12,
+  "andamal dolda": 189,
+  "andamal olasbar": 15,
+  "andamal oklar": 11,
+  "forbud avvikelse": 1
  },
  "poster": [
   {
@@ -5043,11 +5043,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 20 meter på Svennebygränds norra sida enligt kartbildska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 15.00. Under tiden tisdag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -15559,11 +15563,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Läggestavägens västra sida mellanBjörksundsslingan och Idögränd enligt kartbild ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods måndag klockan 07.00 - 17.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -17106,11 +17114,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 10 meter på Beata Sparres Gränds östra sida enligtkartbild ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -17124,11 +17136,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 12 meter på Beata Sparres Gränds norra sida enligtkartbild ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -17142,11 +17158,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 12 meter på Kvarnhagsgatans sydvästra sida enligtkartbild ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -17272,11 +17292,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Rävsnäsvägens sydvästra sida enligtkartbild ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 08.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -17290,11 +17314,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Rävsnäsvägens norra sida enligt kartbildska vara ändamålsplats för lastning eller lossning av tungt eller skrymmande gods måndag klockan 08.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -18039,8 +18067,25 @@
    "stadsdel": "Norra Ängby",
    "gallerFran": "2018-03-12",
    "stracker": 1,
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "vardag-ej-dagfore",
+     700,
+     900
+    ],
+    [
+     "onsdag",
+     900,
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
+    ]
+   ],
+   "orsak": "datan saknar onsdag|900|1600||1101,515",
    "mening": "På markerad sträcka på Vultejusvägens östra sida mellan Hågavägen ochPeringskiöldsvägen enligt kartbild får fordon inte stannas eller parkeras. Förbudet gäller vardagar utom vardag före sön- och helgdag klockan 07.00 - 09.00. Under tiden onsdag klockan 09.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -18135,11 +18180,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 12 meter på Dörrvägens norra sida mellan Skrinvägenoch Ramvägen enligt kartbild ska vara ändamålsplats för lastning eller lossning avtungt eller skrymmande gods onsdag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -18277,11 +18326,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Östmarksgatans norra sida mellanVitsandsgatan och Färnebogatan enligt kartbild ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods tisdag klockan 08.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -18295,11 +18348,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Östmarksgatans nordöstra sida mellanVitsandsgatan och Färnebogatan enligt kartbild ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods tisdag klockan 08.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -18531,11 +18588,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Markerad sträcka mellan 0 och 15 meter på Björksundsslingans nordöstra sida enligtkartbild ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods torsdag klockan 08.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19113,11 +19174,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 7 meter på Vita Liljans Vägs norra sida mellan Concordiavägen ochTempelriddarvägen på den sträcka som anges på kartan ska vara ändamålsplats förlastning eller lossning av tungt eller skrymmande gods måndag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19333,11 +19398,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 12 meter på Victor Balcks Vägs västra sida mellan Polovägen ochGubbängsvägen på den sträcka som anges på kartan ska vara ändamålsplats förlastning eller lossning av tungt eller skrymmande gods tisdag klockan 06.00 - 12.00. Under tiden måndag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19500,8 +19569,30 @@
    "stadsdel": "Grimsta",
    "gallerFran": "2019-05-02",
    "stracker": 1,
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "dagfore",
+     1100,
+     1800
+    ],
+    [
+     "sonhelg",
+     1100,
+     1800
+    ],
+    [
+     "onsdag",
+     800,
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
+    ]
+   ],
+   "orsak": "datan saknar sonhelg|1100|1800; onsdag|800|1600||1101,515",
    "mening": "På Silversmedsplans södra sida mellan Silversmedsgränd och Grimstagatan på densträcka som anges på kartan får fordon inte stannas eller parkeras. Förbudet gäller under tiden vardag före sön- och helgdag klockan 11.00 - 18.00 och sön- och helgdag klockan 11.00 - 18.00. Under tiden onsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras"
   },
   {
@@ -19630,11 +19721,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Läggestavägens västra sida mellan Björksundsslingan ochIdögränd på den sträcka som anges på kartan ska vara ändamålsplats för lastning ellerlossning av tungt eller skrymmande gods onsdag klockan 08.00 - 16.00 och fredag klockan 08.00 - 16.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19730,11 +19825,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 13 meter på Ängsullsvägens södra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods onsdag klockan 06.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19748,11 +19847,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 13 meter på Ängsullsvägens södra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods onsdag klockan 06.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -19917,11 +20020,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Tumultgränds västra sida mellan vändplatsen ochSörgårdsvägen på den sträcka som anges på karta ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods tisdag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -20059,11 +20166,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Tumultgränds västra sida mellan vändplatsen ochSörgårdsvägen på den sträcka som anges på karta ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods tisdag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -20431,8 +20542,30 @@
    "stadsdel": "Hökarängen",
    "gallerFran": "2020-02-13",
    "stracker": 1,
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "vardag-ej-dagfore",
+     700,
+     1300
+    ],
+    [
+     "dagfore",
+     700,
+     1300
+    ],
+    [
+     "fredag",
+     1300,
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
+    ]
+   ],
+   "orsak": "datan saknar dagfore|700|1300; fredag|1300|1600||1101,515",
    "mening": "Mellan 0 och 16 meter på Sjöskumsvägens nordvästra sida på den sträcka som angespå kartan får fordon inte stannas eller parkeras. Förbudet gäller under tiden vardagar utom vardag före sön- och helgdag klockan 07.00 - 13.00 och vardag före sön- och helgdag klockan 07.00 - 13.00. Under tiden fredag klockan 13.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -20547,11 +20680,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 12 meter på Gåshällsvägens nordvästra sida på den sträcka som angespå kartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods tisdag klockan 07.00 - 19.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1 november - 15maj får dock fordon inte parkeras"
   },
   {
@@ -20575,11 +20712,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 13 meter på Annebodavägens nordöstra sida på den sträcka som angespå kartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods tisdag klockan 08.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21080,11 +21221,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 17 meter på Lurstigens norra sida på den sträcka som anges på kartanska vara ändamålsplats för lastning eller lossning av tungt eller skrymmande gods tisdag klockan 08.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -21396,11 +21541,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Björksundsslingans nordöstra sida på den sträcka somanges på kartan ska vara ändamålsplats för lastning eller lossning av tungt ellerskrymmande gods torsdag klockan 08.00 - 16.00 och fredag klockan 08.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21431,11 +21580,28 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "måndag",
+     700,
+     1700
+    ],
+    [
+     "torsdag",
+     700,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar torsdag|700|1700",
    "mening": "Mellan 0 och 10 meter på Ormängsgatans nordöstra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 17.00 och torsdag klockan 07.00 - 17.00. Under tiden tisdag klockan 08.00 - 16.00 1 november -15 maj får dock fordon inte parkeras."
   },
   {
@@ -21466,11 +21632,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 10 meter på Gränsvägens västra sida mellan Elsbyvägen och HugoNissars Väg på den sträcka som anges på kartan ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods onsdag klockan 07.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21598,11 +21768,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 9 meter på Blåsutvägens östra sida mellan Artistvägen och Gravörgrändpå den sträcka som anges på kartan ska vara ändamålsplats för lastning eller lossningav tungt eller skrymmande gods måndag klockan 06.00 - 15.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1 november - 15maj får dock fordon inte parkeras"
   },
   {
@@ -21797,11 +21971,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Cigarrvägens nordöstra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 15.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21815,11 +21993,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 12 meter på Kristallvägens norra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 16.00. Under tiden torsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21833,11 +22015,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Rubinvägens norra sida på den sträcka som anges på kartanska vara ändamålsplats för lastning eller lossning av tungt eller skrymmande gods måndag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21851,11 +22037,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Rubinvägens sydvästra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods måndag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21869,11 +22059,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Saltvägens östra sida mellan Korintvägen och Muskotvägenpå den sträcka som anges på kartan ska vara ändamålsplats för lastning eller lossningav tungt eller skrymmande gods fredag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21887,11 +22081,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Saltvägens östra sida mellan Muskotvägen ochKumminvägen på den sträcka som anges på kartan ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods fredag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21915,11 +22113,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Tobaksvägen östra sida mellan Cigarrvägen ochSjöskumsvägen på den sträcka som anges på kartan ska vara ändamålsplats förlastning eller lossning av tungt eller skrymmande gods måndag klockan 07.00 - 15.00 och onsdag klockan 07.00 - 15.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21933,11 +22135,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Tobaksvägens östra sida mellan Piprensarvägen ochCigarrvägen på den sträcka som anges på kartan ska vara ändamålsplats för lastningeller lossning av tungt eller skrymmande gods måndag klockan 07.00 - 15.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21951,11 +22157,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Tobaksvägens östra sida mellan Munstycksvägen ochPiprensarvägen på den sträcka som anges på kartan ska vara ändamålsplats förlastning eller lossning av tungt eller skrymmande gods fredag klockan 07.00 - 15.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21979,11 +22189,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Ullerudsbackens västra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods torsdag klockan 07.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -21997,11 +22211,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Östmarksgatans nordöstra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods tisdag klockan 06.00 - 12.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -22065,11 +22283,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "Mellan 0 och 15 meter på Rädisvägens nordöstra sida på den sträcka som anges påkartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmandegods tisdag klockan 07.00 - 22.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -22501,11 +22723,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Montörsvägens norra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning eller lossning av tungt eller skrymmande gods onsdag klockan 07.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -23350,11 +23576,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Nordingrågatans sydöstra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 06.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -23462,11 +23692,28 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "tisdag",
+     700,
+     1700
+    ],
+    [
+     "onsdag",
+     700,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar onsdag|700|1700",
    "mening": "På Lysviksgatans sydvästra sida på de 11 meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 17.00 och onsdag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -23621,11 +23868,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Skagersvägens nordöstra sida mellan Bolmensvägen och Vindomsvägen på de 15meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 17.00. Under tiden måndag klockan 08.00 - 16.00 under tiden 1 november - 15 majfår dock fordon inte parkeras"
   },
   {
@@ -24290,11 +24541,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Bordsvägens sydöstra sida mellan Skåpvägen och Herrhagsvägen på de 15 metersom anges på kartan ska vara ändamålsplats för lastning och lossning torsdag klockan 06.00 - 15.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -25073,11 +25328,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Basgränds sydvästra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 06.00 - 15.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -25091,11 +25350,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Basgränds sydvästra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 06.00 - 15.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -25245,11 +25508,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Vadmalsvägens norra sida mellan Damastvägen och Kvarnbacksvägen på de 15meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 06.00 - 14.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -25496,11 +25763,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Majrovägens norra sida mellan Lingvägen och Getfotsvägen på de 15 meter somanges på kartan ska vara ändamålsplats för lastning och lossning torsdag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -25674,11 +25945,28 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "måndag",
+     700,
+     1700
+    ],
+    [
+     "onsdag",
+     700,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar onsdag|700|1700",
    "mening": "På Getfotsvägens nordöstra sida mellan Bordsvägen och Rubanksgränd på de 12meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 17.00 och onsdag klockan 07.00 - 17.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden1:a november - 15:e maj får dock fordon inte parkeras."
   },
   {
@@ -25749,11 +26037,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Torsbygatans nordvästra sida mellan vändplatsen och Larsbodavägen på de 12meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 17.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26348,11 +26640,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Harpsundsvägens västra sida mellan Skebokvarnsvägen och Trollesundsvägen påde 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning torsdag klockan 08.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 1 november- 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26366,11 +26662,28 @@
     [
      "fredag",
      800,
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
+    ]
+   ],
+   "klass": "dolda",
+   "regler": [
+    [
+     "tisdag",
+     600,
+     1600
+    ],
+    [
+     "onsdag",
+     600,
      1600
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "orsak": "datan saknar onsdag|600|1600",
    "mening": "På Ängsullsvägens södra sida på de 13 meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 06.00 - 16.00 och onsdag klockan 06.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26457,11 +26770,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Gullingeplans sydvästra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26475,11 +26792,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Gullingeplans sydvästra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26623,11 +26944,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Snödroppsgränds nordöstra sida på de 10 meter som anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 06.00 - 17.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -26720,11 +27045,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Boktryckarvägens sydöstra sida mellan Arvodesvägen och Stilgjutarvägen på de12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -26738,11 +27067,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Boktryckarvägens sydöstra sida mellan Arvodesvägen och Stilgjutarvägen på de12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -26773,11 +27106,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Muskotvägens södra sida mellan vändplatsen och Saltvägen på de 12 meter somanges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 14.00. Under tiden fredag klockan 08.00 - 16.00 under tiden1:a november - 15:e maj får dock fordon inte parkeras."
   },
   {
@@ -26968,11 +27305,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Tunnlandsvägens sydvästra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -26986,11 +27327,15 @@
     [
      "fredag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Tunnlandsvägens sydvästra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 16.00. Under tiden fredag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -31242,11 +31587,15 @@
     [
      "tisdag",
      600,
-     800
+     800,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Pepparvägens östra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 16.00. Under tiden tisdag klockan 06.00 - 08.00 under tiden 1:anovember - 15:e maj får dock fordon inte parkeras."
   },
   {
@@ -31637,11 +31986,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Östmarksgatans nordöstra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 12.00 och onsdag klockan 07.00 - 12.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -31936,11 +32289,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Postiljonsvägens västra sida mellan vändplatsen och Frimärksvägen på de 15 metersom anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 18.00. Under tiden måndag klockan 08.00 - 16.00 undertiden 1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -31974,11 +32331,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Kaggeholmsvägens sydvästra sida mellan Mörkövägen och Hanvedsgatan på de 12meter som anges på kartan ska vara ändamålsplats för lastning och lossning torsdag klockan 06.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 undertiden 1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32115,11 +32476,15 @@
     [
      "tisdag",
      800,
-     1100
+     1100,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Ellen Keys Gata östra sida mellan vändplatsen och Fruängsgatan på de 15 metersom anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 11.00 - 17.00. Under tiden tisdag klockan 08.00 - 11.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32153,11 +32518,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Varuvägens östra sida på de 12 meter som anges på kartan ska vara ändamålsplatsför lastning och lossning måndag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32300,11 +32669,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Drachmannsgatans västra sida mellan Hollbergsgatan och Grundtvigsgatan på de12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 06.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32318,11 +32691,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Elias Lönnrots Vägs södra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 08.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32368,11 +32745,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Holbergsgatans västra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 06.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32386,11 +32767,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Holbergsgatans sydvästra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32426,11 +32811,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Sigrid Undsets Gatas västra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 07.00 - 16.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32444,11 +32833,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Wergelandsgatans östra sida mellan Holbergsgatan och Vinjegatan på de 15 metersom anges på kartan ska vara ändamålsplats för lastning och lossning fredag klockan 07.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32533,11 +32926,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Ångermannagatans södra sida på de 20 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32679,11 +33076,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Skagersvägens sydvästra sida mellan Sköntorpsvägen och Vindomsvägen på de 12meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 16.00. Under tiden måndag klockan 08.00 - 16.00 under tiden 1 november - 15 majfår dock fordon inte parkeras"
   },
   {
@@ -32717,11 +33118,15 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Arvid Mörnes Vägs nordöstra sida på de 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 16.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32765,11 +33170,15 @@
     [
      "tisdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Björnsonsgatans nordöstra sida mellan Kiellandsplan och Arvid Mörnes Väg på de15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning måndag klockan 07.00 - 16.00. Under tiden tisdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32871,11 +33280,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Härjedalsgatans sydvästra sida mellan Mörsilsgatan och Vällingbyvägen på de 15meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 15.00 och onsdag klockan 07.00 - 15.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -32889,11 +33302,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Härjedalsgatans sydvästra sida mellan Mörsilsgatan och Vällingbyvägen på de 15meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 07.00 - 15.00 och onsdag klockan 07.00 - 15.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1 november - 15 maj får dock fordon inte parkeras"
   },
   {
@@ -33325,11 +33742,15 @@
     [
      "måndag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Skagersvägens nordöstra sida mellan Vindomsvägen och Sköntorpsvägen på de 15meter som anges på kartan ska vara ändamålsplats för lastning och lossning onsdag klockan 07.00 - 17.00. Under tiden måndag klockan 08.00 - 16.00 under tiden 1 november - 15 majfår dock fordon inte parkeras"
   },
   {
@@ -33732,11 +34153,28 @@
     [
      "tisdag",
      200,
-     700
+     700,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "vardag-ej-dagfore",
+     700,
+     1900
+    ],
+    [
+     "dagfore",
+     1100,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar dagfore|1100|1700",
    "mening": "På Hägerstensvägens södra sida mellan Örnsbergsvägen och Manhemsgatan på de 10meter som anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00. Under tiden tisdag klockan 02.00 - 07.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -33760,11 +34198,28 @@
     [
      "tisdag",
      200,
-     700
+     700,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "vardag-ej-dagfore",
+     700,
+     1900
+    ],
+    [
+     "dagfore",
+     1100,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar dagfore|1100|1700",
    "mening": "På Hägerstensvägens södra sida mellan Lilla Aspuddsvägen och Vallfartsvägen ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 -17.00. Under tiden tisdag klockan 02.00 - 07.00 under tiden 1november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -33778,11 +34233,28 @@
     [
      "måndag",
      200,
-     700
+     700,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "vardag-ej-dagfore",
+     700,
+     1900
+    ],
+    [
+     "dagfore",
+     1100,
+     1700
+    ]
+   ],
+   "orsak": "datan saknar dagfore|1100|1700",
    "mening": "På Hägerstensvägens norra sida mellan Sigfridsvägen och Erik Segersälls Väg på de26 meter som anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00 och vardag före sön- och helgdag klockan 11.00 - 17.00. Under tiden måndag klockan 02.00 - 07.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -33843,11 +34315,15 @@
     [
      "onsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Saltvägens östra sida på de 15 meter som anges på kartan ska vara ändamålsplatsför lastning och lossning fredag klockan 07.00 - 16.00. Under tiden onsdag klockan 08.00 - 16.00 under tiden1:a november - 15:e maj får dock fordon inte parkeras."
   },
   {
@@ -33948,11 +34424,15 @@
     [
      "måndag",
      0,
-     700
+     700,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Medaljonggatans nordöstra sida på de 12 meter som anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00. Under tiden måndag klockan 00.00 - 07.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -33966,11 +34446,15 @@
     [
      "måndag",
      0,
-     700
+     700,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "lika",
    "mening": "På Medaljonggatans nordöstra sida på de 13 meter som anges på kartan ska vara ändamålsplats för lastning och lossning vardagar utom vardag före sön- och helgdag klockan 07.00 - 19.00. Under tiden måndag klockan 00.00 - 07.00 under tiden1 november - 15 maj får dock fordon inte parkeras."
   },
   {
@@ -34191,11 +34675,28 @@
     [
      "torsdag",
      800,
-     1600
+     1600,
+     null,
+     [
+      1101,
+      515
+     ]
     ]
    ],
-   "klass": "oklar",
-   "orsak": "säsong",
+   "klass": "dolda",
+   "regler": [
+    [
+     "tisdag",
+     600,
+     1900
+    ],
+    [
+     "fredag",
+     600,
+     1900
+    ]
+   ],
+   "orsak": "datan saknar fredag|600|1900",
    "mening": "På Stigtomtavägens östra sida mellan Gamla Huddingevägen och Örboholmsvägen påde 15 meter som anges på kartan ska vara ändamålsplats för lastning och lossning tisdag klockan 06.00 - 19.00 och fredag klockan 06.00 - 19.00. Under tiden torsdag klockan 08.00 - 16.00 under tiden 1november - 15 maj får fordon inte parkeras."
   },
   {

@@ -138,6 +138,31 @@ function dagKod(d) {
   if (/^vardag/.test(d)) return 'vardag';
   return d.replace(/ar$/, '');                         // måndagar → måndag
 }
+// ── Säsongsstädning (2026-12-09) ────────────────────────────────────────────
+// «Under tiden onsdag klockan 08.00 - 16.00 1 november - 15 maj får dock fordon inte parkeras»
+// är vinterstädningen. Förr gjorde månaden hela föreskriften «oklar», och den kom aldrig in i
+// tabellen – 87 föreskrifter (111 sträckor) där kartdatan saknar städfönstret helt, och appen
+// visade grönt mitt i städningen (Silversmedsplan 0180 2019:02890, onsdag 9 december).
+// Bara EXAKT den här meningsformen godtas: en dag, ett klockslag, ett datumspann, ett
+// parkeringsförbud. Allt annat med en månad i (säsong på själva förbudet, «gäller inte …»)
+// förblir «oklar» som förut. Regeln får säsongen som femte fält: [dag, från, till, null, [MMDD, MMDD]]
+// – fjärde fältet är veckoparitet i Göteborgs tabell och lämnas tomt.
+const MANAD = { januari: 1, februari: 2, mars: 3, april: 4, maj: 5, juni: 6, juli: 7, augusti: 8,
+                september: 9, oktober: 10, november: 11, december: 12 };
+// «1:a november - 15:e maj» och PDF-limmet «undertiden»/«tiden1:a» förekommer också (Getfotsvägen,
+// Muskotvägen, Pepparvägen, Postiljonsvägen) – samma mening, annan stavning.
+const DATUM = '(\\d{1,2})(?::[ae])?\\s*(januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december)';
+const SASONGSSTAD = new RegExp('^under\\s*tiden ' + DAG + '\\s*,?\\s*klockan\\s*' + TID
+  + '\\s*,?\\s*(?:under\\s*tiden\\s*)?' + DATUM + '\\s*-\\s*' + DATUM
+  + '\\s*får (?:dock )?fordon inte parkeras\\.?\\s*$', 'i');
+function sasongsstad(m) {
+  const x = SASONGSSTAD.exec(m.trim());
+  if (!x) return null;
+  const [, dag, h1, m1, h2, m2, d1, man1, d2, man2] = x;
+  const fran = MANAD[man1.toLowerCase()] * 100 + +d1, till = MANAD[man2.toLowerCase()] * 100 + +d2;
+  if (+d1 < 1 || +d1 > 31 || +d2 < 1 || +d2 > 31) return null;
+  return [dagKod(dag), +h1 * 100 + +m1, +h2 * 100 + +m2, null, [fran, till]];
+}
 // lager 'andamal': bara meningen «ska vara ändamålsplats …» ger lastplatsens tider. Meningar
 // som «Under tiden tisdag klockan 00.00 - 06.00 får dock fordon inte parkeras» är gatans
 // städnatt – ett ANNAT förbud som appen redan visar ur städdatan. Läggs de i lastplatsens
@@ -150,6 +175,8 @@ function tolka(text, lager) {
     if (/^[ÖO]vrig tid/i.test(m)) continue;
     if (!FORBUDSMENING.test(m)) continue;
     const mal = (lager === 'andamal' && !/ändamålsplats/i.test(m)) ? dock : regler;
+    const ss = sasongsstad(m);
+    if (ss) { mal.push(ss); kallor.push(m); continue; }   // se SÄSONGSSTÄDNING ovan
     // Bara i förbudsmeningen – «beslutade den 24 maj 2017» står i varje föreskrift.
     if (/\b(januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december)\b/i.test(m)) oklar.push('säsong');
     // «udda/jämn VECKA» – inte «Sveavägens udda sida», som står i platsbeskrivningen.
