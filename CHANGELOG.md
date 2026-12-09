@@ -14,6 +14,28 @@ Varje patch-version är en logisk bunt commits (samma princip som v1.0.0–v1.5.
 redan använde), inte en version per enskild commit – annars blir en rollback
 följd av dess egen återställning två meningslösa versionsnummer i rad.
 
+## v1.58.0 – 2026-12-09
+**Fri parkering som saknades på kartan i Stockholm – utlöst av den första felrapporten.**
+
+- Första «Stämmer inte?»-rapporten (Silversmedsplan, Grimsta): kortet sa «Parkering förbjuden»,
+  skylten säger «2 tim 8–20 · städning torsdag 8–16». Parkeringsraderna är registrerade som
+  YTOR av typen «Avgiftsfri parkering», och den typen ritades inte alls – bara körgångsförbudet
+  syntes, så hela ytan såg förbjuden ut. Sådana ytor ritas nu som linjer, på samma sätt som
+  boende- och MC-ytorna sedan augusti. Hela staden: 220 föreskrifter, alla i ytterstaden.
+  46 breda ytor med flera rader ritas fortfarande inte – en linje vore fel för dem.
+- Fri parkering helt utan städning försvann också: appen förutsatte att varje sådan plats har
+  en förbudspost för städningen, och när den saknas filtrerades platsen bort. 94 föreskrifter,
+  t.ex. Kanaans väg och Hanstavägen. Visas nu.
+- Kortet för en plats med eget städfönster säger när nästa städning är («i morgon 08:00»).
+  Förut stod «Ingen städning de närmaste 8 dygnen» dagen före, eftersom stadens servicedagar
+  inte känner till de här fönstren. Natt-läget visar dem orange («flytta innan 08») i stället
+  för «Trygg över natten». Gällde även fria sträckor som redan visades.
+- «Nästa städning på torsdag» en torsdag (en vecka bort) skrivs nu som datum.
+- Oförändrat, uppmätt: innerstan (fem punkter) och alla förbudslinjer på tio testpunkter.
+  Ytorna döljer inga förbud – annars försvann vändplatsförbudet på Astrakangatan.
+- Känt kvar: på Silversmedsplans lilla rad har stadens data «2 tim» bara för vardagar, skylten
+  säger alla dagar. Det är stadens data som är ofullständig.
+
 ## v1.57.0 – 2026-11-23
 **Hela boendezonen på kartan i Göteborg.**
 
